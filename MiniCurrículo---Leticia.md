@@ -1,0 +1,1 @@
+Meu nome é Leticia, tenho 23 anos, estou no 3 semestre de sistemas de informação na Mackenzie, sou formada em redes de computadores pelo SENAI e atualmente trabalho como analista.
