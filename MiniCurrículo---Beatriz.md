@@ -1,0 +1,1 @@
+Meu nome é Beatriz Vieira, tenho 19 anos e no momento estou cursando o 3° semestre de Sistemas de Informação na Universidade Presbiteriana Mackenzie. Sou certificada em técnicas administrativas e realizo curso por fora de linguagem de programação - java. Futuramente desejo trabalhar com Bancos de Dados. 
