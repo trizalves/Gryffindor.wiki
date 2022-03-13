@@ -1,1 +1,1 @@
-Welcome to the Gryffindor wiki!
+https://github.com/trizalves/Gryffindor.
