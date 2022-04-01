@@ -8,5 +8,9 @@
 ![3](https://user-images.githubusercontent.com/89753145/160754596-2e3a9d9f-11b9-4da3-a59b-fadabf3a3383.jpg)
 ![4](https://user-images.githubusercontent.com/89753145/160754602-d6867765-9ed4-49e2-824d-1cf86a135933.jpg)
 
+## Diagrama Atividade - Solicita Serviço - (prestadores disponíveis/carga horaria)
+
+![afiliar (1)](https://user-images.githubusercontent.com/89753145/161175770-4ff76808-d229-44ea-9f99-b481f44bdacd.jpeg)
+
 (Realizado por: Rafael Guizelini Guerino)
 
