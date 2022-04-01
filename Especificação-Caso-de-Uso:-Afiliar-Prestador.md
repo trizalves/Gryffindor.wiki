@@ -9,4 +9,4 @@
 
 ![afiliar](https://user-images.githubusercontent.com/89753145/161170771-8357f360-d943-411d-a6b5-db720221acd7.jpeg)
 
-(Realizado por: Beatriz Vieira Alves)
+(Realizado por: Letícia do Carmo Souza Silva)
