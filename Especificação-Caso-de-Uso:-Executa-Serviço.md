@@ -7,4 +7,8 @@
 ![2](https://user-images.githubusercontent.com/89753145/160763399-01ba3e13-61be-4971-89f0-3f6b6a82a425.jpg)
 ![3](https://user-images.githubusercontent.com/89753145/160763247-ba86ed38-9d85-421f-be6d-4fb883450f5b.jpg)
 
+## Diagrama Atividade - Executa Serviço - (Validação/Pagamento)
+
+![afiliar (2)](https://user-images.githubusercontent.com/89753145/161184208-3057005a-3e4b-4ca0-9ad9-b4c3da018422.jpeg)
+
 (Realizado por: Beatriz Vieira Alves)
