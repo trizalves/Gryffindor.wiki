@@ -9,4 +9,9 @@
 
 ![afiliar](https://user-images.githubusercontent.com/89753145/161170771-8357f360-d943-411d-a6b5-db720221acd7.jpeg)
 
-(Realizado por: Letícia do Carmo Souza Silva)
+````
+Copyright ©
+REALIZADO POR:
+
+Letícia do Carmo Souza Silva - TIA 32157843
+````
