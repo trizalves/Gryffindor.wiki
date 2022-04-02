@@ -12,6 +12,5 @@
 ````
 Copyright ©
 REALIZADO POR:
-
 Letícia do Carmo Souza Silva - TIA 32157843
 ````
