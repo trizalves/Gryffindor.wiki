@@ -15,7 +15,6 @@
 ````
 Copyright ©
 REALIZADO POR:
-
 Rafael Guizelini Guerino - TIA 32131501
 ````
 
