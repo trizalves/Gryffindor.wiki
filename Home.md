@@ -6,3 +6,13 @@
 
 ![GitHub Org's stars](https://img.shields.io/github/stars/trizalves?style=social)
 ![site](http://img.shields.io/static/v1?label=SISTEMA&message=Gryffindor&color=blue&red=for-the-badge)
+
+
+````
+Copyright ©
+SISTEMA Gryffindor REALIZADO POR:
+
+Beatriz Vieira Alves - TIA 32118929
+Letícia do Carmo Souza Silva - TIA 32157843
+Rafael Guizelini Guerino - TIA 32131501
+````
