@@ -12,5 +12,10 @@
 
 ![afiliar (1)](https://user-images.githubusercontent.com/89753145/161175770-4ff76808-d229-44ea-9f99-b481f44bdacd.jpeg)
 
-(Realizado por: Rafael Guizelini Guerino)
+````
+Copyright ©
+REALIZADO POR:
+
+Rafael Guizelini Guerino - TIA 32131501
+````
 
