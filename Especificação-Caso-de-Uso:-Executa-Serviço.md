@@ -11,4 +11,9 @@
 
 ![afiliar (2)](https://user-images.githubusercontent.com/89753145/161184208-3057005a-3e4b-4ca0-9ad9-b4c3da018422.jpeg)
 
-(Realizado por: Beatriz Vieira Alves)
+````
+Copyright ©
+REALIZADO POR:
+
+Beatriz Vieira Alves - TIA 32118929
+````
