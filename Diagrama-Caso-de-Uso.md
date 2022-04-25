@@ -2,8 +2,8 @@
 <p> Descrição da funcionalidade proposta para um sistema projetado. </p>
 
 
+![Main](https://user-images.githubusercontent.com/89753145/165160773-3b645d8b-9487-4170-8588-8475fc555f50.jpg)
 
-![GitHub_casodeuso](https://user-images.githubusercontent.com/89753145/161142974-4db8dcb0-fe04-4d7e-a95a-623aef4414a5.jpg)
 
 
 ````
