@@ -16,6 +16,9 @@
 ![afiliacao 1](https://user-images.githubusercontent.com/89753145/166128805-87d268ee-0604-4a65-abb4-9963d5e281a4.jpeg)
 ![afiliacao 2](https://user-images.githubusercontent.com/89753145/166128806-fb8bc0e2-c306-44e1-9ee1-c1ed4be6483b.jpeg)
 
+## Diagrama de Sequencia - Afiliação
+![diagaramaafiliacao](https://user-images.githubusercontent.com/89753145/166130167-2659e95e-0e3e-4ec4-b75f-b32f819fb29e.jpeg)
+
 
 ````
 Copyright ©
