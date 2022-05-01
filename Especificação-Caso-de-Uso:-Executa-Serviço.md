@@ -14,9 +14,13 @@
 
 ![prototipo](https://user-images.githubusercontent.com/89753145/166128366-b4f2d777-ab03-4939-95f8-0d5770dc6c42.jpeg)
 
+## Diagrama de Sequencia - Executa Serviço
+![executa](https://user-images.githubusercontent.com/89753145/166130292-965006d5-2d89-4d1c-b1fb-be295bc9c134.png)
+
+
+
 ````
 Copyright ©
 REALIZADO POR:
-
 Beatriz Vieira Alves - TIA 32118929
 ````
