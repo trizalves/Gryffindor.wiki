@@ -1,6 +1,7 @@
 ## Modelo: Diagrama de Domínio
 
 <p> Modelo de Negócios visando as Entidades do Sistema. </p>
+
 ![Diagrama de domínio DSII (2)](https://user-images.githubusercontent.com/89753145/166128962-cb79cf23-4dc5-43a6-8692-9f56f4c592ba.png)
 
 
