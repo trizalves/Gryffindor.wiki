@@ -1,4 +1,4 @@
-<h2> Especificação de Caso de Uso - Executa Serviço: Visão Prestador </h2>
+<h2> Especificação de Caso de Uso - Executa Serviço: Visão Cliente </h2>
 
 
 ![RN3](https://user-images.githubusercontent.com/89753145/160763125-29112cb6-0890-4877-b279-d25204d527da.jpg)
