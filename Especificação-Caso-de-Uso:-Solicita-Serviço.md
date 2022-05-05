@@ -16,7 +16,7 @@
 
 
 ## Diagrama de Sequencia - Solicita Serviço
-![diagrama sequencia](https://user-images.githubusercontent.com/89753145/166128580-2cc397eb-43c0-45e9-bed3-9a6b1f889f05.jpeg)
+![Diagrama de sequência Solicita Serviço](https://user-images.githubusercontent.com/89753145/166856261-08191608-e084-417b-bbf7-814c093edb27.png)
 
 
 
