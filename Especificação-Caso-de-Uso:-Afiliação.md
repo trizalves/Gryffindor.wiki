@@ -1,11 +1,13 @@
 ## Caso de Uso - Afiliação
 
 ![RN3](https://user-images.githubusercontent.com/89753145/160763945-9892d5f9-9bef-488e-939e-638b227ca1be.jpg)
+![1](https://user-images.githubusercontent.com/89753145/167242497-d2995508-9591-4fa5-8c9a-98fcb5985490.jpg)
+![2](https://user-images.githubusercontent.com/89753145/167242501-971b7706-c54d-4782-a822-d1634a7e5dba.jpg)
+![3](https://user-images.githubusercontent.com/89753145/167242511-f3bd9a5b-26a4-4e15-9e43-a227616df356.jpg)
+![4](https://user-images.githubusercontent.com/89753145/167242512-ec7253d4-535d-49be-bd2b-e5999c76f90f.jpg)
+![5](https://user-images.githubusercontent.com/89753145/167242515-39ff0b77-236c-4d47-815d-f1cc38823b3d.jpg)
 
-![1](https://user-images.githubusercontent.com/89753145/166128734-139d7a06-2cb9-4053-a7ee-c35817ec13e3.jpg)
-![2](https://user-images.githubusercontent.com/89753145/166128930-be8714fe-02f9-4b71-ad88-e3477635286b.jpg)
-![3](https://user-images.githubusercontent.com/89753145/166128889-ad17a135-c347-494a-a317-4208120eab2d.jpg)
-![4](https://user-images.githubusercontent.com/89753145/166128745-f115b743-adbc-4452-8ece-4aa8aa6aaa8b.jpg)
+
 
 ## Diagrama Atividade - Afiliação - (login/confirmação diretrizes)
 
