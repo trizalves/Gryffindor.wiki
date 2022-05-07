@@ -12,9 +12,11 @@
 ![prototipo](https://user-images.githubusercontent.com/89753145/166128366-b4f2d777-ab03-4939-95f8-0d5770dc6c42.jpeg)
 
 ## Diagrama de Sequencia - Executa Serviço:
-![diagramaExecutar drawio (2)](https://user-images.githubusercontent.com/89753145/167238608-0a5bc6a3-ff0e-4001-8e21-0336dbb6f381.png)
+![diagramaExecutardrawio](https://user-images.githubusercontent.com/89753145/167238608-0a5bc6a3-ff0e-4001-8e21-0336dbb6f381.png)
 
 ## Diagrama de Projeto - Executa Serviço:
+![Diagramaprojeto](https://user-images.githubusercontent.com/89753145/167242243-2cad8140-d3e0-42f9-8e0a-a15c2a23d135.png)
+
 
 
 ````
