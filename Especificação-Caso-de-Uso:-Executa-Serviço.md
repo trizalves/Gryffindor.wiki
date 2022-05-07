@@ -13,6 +13,7 @@
 ![prototipo](https://user-images.githubusercontent.com/89753145/166128366-b4f2d777-ab03-4939-95f8-0d5770dc6c42.jpeg)
 
 ## Diagrama de Sequencia - Executa Serviço
+![diagramaExecutar drawio](https://user-images.githubusercontent.com/89753145/167237703-e60e2328-ae17-443f-9f89-9939131fcd83.png)
 
 
 
