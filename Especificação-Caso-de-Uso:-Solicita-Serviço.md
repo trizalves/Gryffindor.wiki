@@ -7,12 +7,11 @@
 ![2](https://user-images.githubusercontent.com/89753145/166128484-a322e701-ca30-4b66-9414-4d348c8482c3.jpg)
 
 
-## Diagrama Atividade - Solicita Serviço - (prestadores disponíveis/carga horaria)
-
-![afiliar (1)](https://user-images.githubusercontent.com/89753145/161175770-4ff76808-d229-44ea-9f99-b481f44bdacd.jpeg)
+## Diagrama Atividade - Solicita Serviço - (Cliente Contrata/Prestador Disponível)
+![Diagramaatv](https://user-images.githubusercontent.com/89753145/167270456-6789afc9-cb98-45a8-9b1b-b0a835f2520c.png)
 
 ## Protótipo - Solicita Serviço
-![prototipo solicita](https://user-images.githubusercontent.com/89753145/166128551-42cf1b3b-4a95-4625-a835-17afe23d0eac.jpeg)
+![prototiposolicita](https://user-images.githubusercontent.com/89753145/166128551-42cf1b3b-4a95-4625-a835-17afe23d0eac.jpeg)
 
 
 ## Diagrama de Sequencia - Solicita Serviço
