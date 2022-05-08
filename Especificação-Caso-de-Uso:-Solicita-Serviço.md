@@ -15,9 +15,10 @@
 
 
 ## Diagrama de Sequencia - Solicita Serviço
-![Diagrama de sequência Solicita Serviço](https://user-images.githubusercontent.com/89753145/166856261-08191608-e084-417b-bbf7-814c093edb27.png)
+![Diagrama de sequência Solicita Serviço](https://user-images.githubusercontent.com/89753145/167320659-e9db95db-4278-4671-931b-ee27d8263f69.jpg)
 
 ## Diagrama de Projeto - Solicita Serviço
+![Diagrama de classe de Projeto](https://user-images.githubusercontent.com/89753145/167320664-bf1b0dc7-0505-4def-9df4-29237a12f37d.jpg)
 
 ````
 Copyright ©
