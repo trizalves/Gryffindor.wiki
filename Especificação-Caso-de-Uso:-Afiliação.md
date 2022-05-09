@@ -21,8 +21,6 @@
 ## Diagrama de Sequencia - Afiliação
 ![diagramasequencia](https://user-images.githubusercontent.com/89753145/167277445-2bf63fb5-c085-48a8-b2dc-30d60c4cdf33.jpeg)
 
-## Diagrama de Projeto - Afiliação 
-
 
 ````
 Copyright ©
