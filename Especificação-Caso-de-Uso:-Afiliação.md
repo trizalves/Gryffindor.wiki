@@ -23,7 +23,6 @@
 
 ## Diagrama de Projeto - Afiliação 
 
-* Leticia não realizou seu Diagrama
 
 ````
 Copyright ©
