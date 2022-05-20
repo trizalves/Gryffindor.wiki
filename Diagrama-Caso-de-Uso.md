@@ -1,8 +1,7 @@
 <h1> Modelo: Caso de Uso </h1>
 <p> Descrição da funcionalidade proposta para um sistema projetado. </p>
 
-
-![Main](https://user-images.githubusercontent.com/89753145/165160773-3b645d8b-9487-4170-8588-8475fc555f50.jpg)
+![Main](https://user-images.githubusercontent.com/89753145/169450247-48cac935-21b2-408e-9a59-04ca86384d4e.jpg)
 
 
 
