@@ -12,7 +12,7 @@
 ![prototipo](https://user-images.githubusercontent.com/89753145/166128366-b4f2d777-ab03-4939-95f8-0d5770dc6c42.jpeg)
 
 ## Diagrama de Sequencia - Pagamento:
-![diagramaExecutardrawio](https://user-images.githubusercontent.com/89753145/167238608-0a5bc6a3-ff0e-4001-8e21-0336dbb6f381.png)
+![sequenciapag](https://user-images.githubusercontent.com/89753145/169640771-216c995c-19de-4b50-9d62-f17be991ddce.png)
 
 ## Diagrama de Projeto - Pagamento:
 ![Diagramaprojeto](https://user-images.githubusercontent.com/89753145/167269676-921f3e7f-7459-44c5-a413-545f1bdd98a3.png)
