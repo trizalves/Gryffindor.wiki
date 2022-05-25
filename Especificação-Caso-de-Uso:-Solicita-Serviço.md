@@ -13,12 +13,11 @@
 ## Protótipo - Solicita Serviço
 ![prototiposolicita](https://user-images.githubusercontent.com/89753145/166128551-42cf1b3b-4a95-4625-a835-17afe23d0eac.jpeg)
 
-
 ## Diagrama de Sequencia - Solicita Serviço
-![Diagrama de sequência Solicita Serviço](https://user-images.githubusercontent.com/89753145/167320659-e9db95db-4278-4671-931b-ee27d8263f69.jpg)
+![Diagrama](https://user-images.githubusercontent.com/89753145/170383082-c85a7336-ed52-4be8-9f04-dbfe6c0e01c7.png)
 
 ## Diagrama de Projeto - Solicita Serviço
-![Diagrama de classe de Projeto](https://user-images.githubusercontent.com/89753145/167320664-bf1b0dc7-0505-4def-9df4-29237a12f37d.jpg)
+![Diagrama](https://user-images.githubusercontent.com/89753145/170383066-bfca1ce9-7cff-4de1-9a91-8a7645c94301.png)
 
 ````
 Copyright ©
