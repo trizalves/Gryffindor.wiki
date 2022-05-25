@@ -1,4 +1,4 @@
-## Caso de Uso - Afiliação
+## Especificação de Caso de Uso - Afiliação: Visão Prestador e Cliente
 
 ![RN3](https://user-images.githubusercontent.com/89753145/160763945-9892d5f9-9bef-488e-939e-638b227ca1be.jpg)
 ![1](https://user-images.githubusercontent.com/89753145/167242497-d2995508-9591-4fa5-8c9a-98fcb5985490.jpg)
