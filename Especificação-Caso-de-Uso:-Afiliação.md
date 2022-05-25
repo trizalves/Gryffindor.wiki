@@ -8,7 +8,6 @@
 ![5](https://user-images.githubusercontent.com/89753145/167242515-39ff0b77-236c-4d47-815d-f1cc38823b3d.jpg)
 
 
-
 ## Diagrama Atividade - Afiliação - (login/confirmação diretrizes)
 
 ![afiliar](https://user-images.githubusercontent.com/89753145/161170771-8357f360-d943-411d-a6b5-db720221acd7.jpeg)
@@ -19,7 +18,10 @@
 ![afiliacao2](https://user-images.githubusercontent.com/89753145/166128806-fb8bc0e2-c306-44e1-9ee1-c1ed4be6483b.jpeg)
 
 ## Diagrama de Sequencia - Afiliação
-![diagramasequencia](https://user-images.githubusercontent.com/89753145/167277445-2bf63fb5-c085-48a8-b2dc-30d60c4cdf33.jpeg)
+![sequencia](https://user-images.githubusercontent.com/89753145/170344963-f4bcfa94-e220-45f0-a3f2-c5eb400fd4c5.jpeg)
+
+## Diagrama de Projeto - Afiliação
+![projeto](https://user-images.githubusercontent.com/89753145/170345083-ba40ecaa-4a68-4e1e-b97b-b919e045c70d.jpeg)
 
 
 ````
