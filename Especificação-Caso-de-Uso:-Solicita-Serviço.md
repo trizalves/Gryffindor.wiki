@@ -14,10 +14,10 @@
 ![prototiposolicita](https://user-images.githubusercontent.com/89753145/166128551-42cf1b3b-4a95-4625-a835-17afe23d0eac.jpeg)
 
 ## Diagrama de Sequencia - Solicita Serviço
-![Diagrama](https://user-images.githubusercontent.com/89753145/170383082-c85a7336-ed52-4be8-9f04-dbfe6c0e01c7.png)
+![Diagrama](https://user-images.githubusercontent.com/89753145/172086924-b5ce8d29-421b-4ad0-b6a8-56700c5360a9.png)
 
 ## Diagrama de Projeto - Solicita Serviço
-![Diagrama](https://user-images.githubusercontent.com/89753145/170383066-bfca1ce9-7cff-4de1-9a91-8a7645c94301.png)
+![Diagrama](https://user-images.githubusercontent.com/89753145/172086933-b0266159-e1eb-4e09-9b3d-22da1a7e500b.png)
 
 ````
 Copyright ©
